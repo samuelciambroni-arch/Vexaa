@@ -76,6 +76,8 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 ## 5. Movimento
 - **A rolagem é da pessoa.** Ela rola quando e até onde quiser. Nunca prender a página para mostrar animação: foi rejeitado com irritação. A capa ocupa uma tela, com a próxima parte aparecendo embaixo.
 - A animação começa quando a pessoa toca. Exemplo: 4 botões com foto do produto e o título claro "Recomendaciones"; tocar troca o produto na tela. Roda por tempo (uns 2 segundos), e um toque novo no meio acelera e segue para o escolhido.
+- **Nada se monta sozinho.** Quando o produto se monta em etapas, a pessoa faz cada uma (põe o recheio, depois arrasta a tampa). O site mostra o próximo passo em texto claro e a peça que falta fica à vista, balançando de leve.
+- A peça de cima que cobre outra: gere 5 quadros intermediários deformando a imagem plana até o produto fechado. Fica muito melhor que trocar uma foto pela outra.
 - O que a rolagem pode mexer: coisas que acompanham o dedo, sem segurar nada.
 - Peso: a queda acelera, na batida o objeto amassa e volta (mola), saltam gotinhas da cor do produto, a câmera treme de leve. Escala maior no alto dá a sensação de vir de perto.
 - Não abra com um zoom gigante no produto: foi rejeitado. O produto aparece inteiro no primeiro segundo, com o nome dele.
@@ -103,7 +105,7 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 - Respeite as regras do negócio (exemplo: máximo de sabores). Pergunte ou use a que o dono deu. Ao chegar no limite, avise na tela.
 - Sem nada escolhido, diga isso com clareza e mostre o recipiente vazio.
 - Cada opção é um `button` com `aria-pressed`; o resumo tem `role="status"`.
-- Tocar ou arrastar a opção até o recipiente funciona igual. No limite, a nova entra e sai a mais antiga, com aviso; nunca travar a pessoa. Sempre ter botão de tirar cada item e de esvaziar tudo.
+- Tocar ou arrastar a opção até o recipiente funciona igual. No limite, a nova entra e sai a mais antiga, com aviso; nunca travar a pessoa. Sempre ter botão de tirar cada item e de esvaziar tudo. Tirar tem que ser possível na própria imagem do item (um X nela), não só no botão de menos.
 - Botão final abre o WhatsApp do negócio com o texto pronto: `https://wa.me/549` + área + número, só dígitos, e `?text=` com `encodeURIComponent`.
 - O que ainda não existe aparece como "Próximamente", sem prometer data.
 - Mapa e horários reais dos locais. Promoção só se foi publicada por eles.
@@ -142,4 +144,5 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 | Pedaços recortados feios | Folha de peças separadas |
 | Título de um sabor com outro na tela | Os dois vêm da mesma lista |
 | Enfeite em cima do nome | Mudar a posição, conferir com foto |
+| Nome da marca quebrado em duas linhas no celular do dono (letra do sistema maior) | Uma linha só, com ajuste do tamanho por script |
 | Botão fixo cobrindo texto | Conferir com foto em 360 px |
