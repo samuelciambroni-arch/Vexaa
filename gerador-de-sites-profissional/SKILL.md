@@ -74,8 +74,9 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 - Não use a mesma foto pintada como se fossem produtos diferentes nas cenas grandes: dá para notar.
 
 ## 5. Movimento
-- A rolagem controla a cena (`position: sticky`), com suavização. Rolar devagar mostra tudo; rolar rápido não pode pular nem deixar a cena pela metade: limite a velocidade da animação e reserve no fim meia tela parada, com a cena completa, antes de a página seguir.
-- Dê espaço: pelo menos 1,5 tela de rolagem por troca. "Está indo muito rápido" foi reclamação repetida.
+- **A rolagem é da pessoa.** Ela rola quando e até onde quiser. Nunca prender a página para mostrar animação: foi rejeitado com irritação. A capa ocupa uma tela, com a próxima parte aparecendo embaixo.
+- A animação começa quando a pessoa toca. Exemplo: 4 botões com foto do produto e o título claro "Recomendaciones"; tocar troca o produto na tela. Roda por tempo (uns 2 segundos), e um toque novo no meio acelera e segue para o escolhido.
+- O que a rolagem pode mexer: coisas que acompanham o dedo, sem segurar nada.
 - Peso: a queda acelera, na batida o objeto amassa e volta (mola), saltam gotinhas da cor do produto, a câmera treme de leve. Escala maior no alto dá a sensação de vir de perto.
 - Não abra com um zoom gigante no produto: foi rejeitado. O produto aparece inteiro no primeiro segundo, com o nome dele.
 - O primeiro segundo precisa dar vontade de comprar. Nunca abra com o recipiente vazio.
@@ -134,7 +135,8 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 | Negócio que já tinha site | Ficha do Maps primeiro |
 | Pote vazio na abertura | Produto pronto no primeiro segundo |
 | Sorvete caindo como tampa | Parte de baixo arredondada e sabores separados |
-| Cena rápida demais | Mais rolagem por troca |
+| Cena rápida demais | Queda por tempo, mais lenta |
+| Página presa na animação | Rolagem livre, animação por toque |
 | Zoom enorme | Produto inteiro |
 | Cores que não são da marca | Base = cor de base da marca |
 | Pedaços recortados feios | Folha de peças separadas |
