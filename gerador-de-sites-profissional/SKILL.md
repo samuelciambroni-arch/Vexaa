@@ -85,7 +85,7 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 - Animar só `transform` e `opacity`. Pausar fora da tela (IntersectionObserver). Com "reduzir movimento", mostrar cada produto já pronto, sem queda.
 - Trocar o `src` da imagem no meio da cena pisca. Crie todas as imagens antes, espere `img.decode()` e só depois mostre ou esconda.
 - Uma peça que vai por cima da outra só aparece no instante do encaixe; antes disso vira uma linha estranha.
-- Enfeites nunca em cima do nome do produto.
+- Texto nunca na frente do produto: rótulos e nome ficam atrás de tudo que cai, e com o produto parado nada se encosta. Enfeites também não cobrem nome nem botão. Conferir em vários momentos da queda, não só no fim.
 - No celular, os produtos ficam numa coluna de bolinhas com foto na lateral; tocar leva até ele.
 
 ## 6. Aparência
