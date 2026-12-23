@@ -91,11 +91,10 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 - Texto pouco. Cada frase tem que servir para comprar, escolher ou chegar.
 - Sem cara de IA: nada de roxo com degradê, cartões iguais em fila, ícones genéricos, frases de vendedor, etiquetas pequenas em cima dos títulos.
 - Fonte com personalidade parecida com a da marca, embutida no arquivo.
-- Passagem entre partes: **degradê simples** da cor da cena para a cor da página. Calda escorrendo desenhada foi rejeitada.
+- Passagem entre partes: a cena fica parada e a parte seguinte **sobe por cima como uma folha de cantos arredondados**, enquanto o produto encolhe e vai para o canto virar o resumo do pedido. Calda desenhada e degradê até o branco foram rejeitados.
 - Fotos muito ampliadas de textura também foram rejeitadas: mostre o produto inteiro.
 - Celular primeiro (360 e 384 px de largura), depois computador. No computador os produtos principais ficam em fila para arrastar com o mouse.
 - Texto do corpo com 16 px ou mais; título em até duas linhas em 360 px. No máximo duas fontes.
-- O degradê fica atrás do produto, para não apagar ele.
 - `svh` para posicionar, `lvh` para a altura da cena, para a barra do navegador não cortar nada.
 
 ## 7. Pedido que vende
@@ -103,6 +102,7 @@ Longo (300 a 1000 palavras), em inglês, com: tamanho vertical 9:16, fundo chapa
 - Respeite as regras do negócio (exemplo: máximo de sabores). Pergunte ou use a que o dono deu. Ao chegar no limite, avise na tela.
 - Sem nada escolhido, diga isso com clareza e mostre o recipiente vazio.
 - Cada opção é um `button` com `aria-pressed`; o resumo tem `role="status"`.
+- Tocar ou arrastar a opção até o recipiente funciona igual. No limite, a nova entra e sai a mais antiga, com aviso; nunca travar a pessoa. Sempre ter botão de tirar cada item e de esvaziar tudo.
 - Botão final abre o WhatsApp do negócio com o texto pronto: `https://wa.me/549` + área + número, só dígitos, e `?text=` com `encodeURIComponent`.
 - O que ainda não existe aparece como "Próximamente", sem prometer data.
 - Mapa e horários reais dos locais. Promoção só se foi publicada por eles.
