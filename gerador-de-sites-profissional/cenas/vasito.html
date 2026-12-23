@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Artesian, helado artesanal en La Plata</title><meta name="robots" content="noindex"><meta name="theme-color" content="#9c2b30">
+<meta name="description" content="Armá tu helado y pedilo por WhatsApp. Artesian, en 51 y 16 y en City Bell.">
+<style>
+@font-face{font-family:Bod;font-style:italic;font-weight:400;src:url(data:font/woff2;base64,@@BOD@@) format("woff2")}
+@font-face{font-family:Mon;font-weight:100 900;src:url(data:font/woff2;base64,@@MON@@) format("woff2")}
+:root{--r1:#b5393c;--r2:#9c2b30;--vino:#7a1d24;--crema:#fffdfb;--salvia:#fbefed;--tinta:#43191c;--madera:#d9a869}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--crema);color:var(--tinta);font:500 17px/1.5 Mon,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.it{font:italic 400 1em/1.02 Bod,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:8px}
+.w{max-width:1080px;margin:auto;padding-inline:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:26px;background:var(--crema);color:var(--vino);font-weight:700;text-decoration:none;transition:transform .16s}.b:active{transform:scale(.96)}
+.b.v{background:var(--r2);color:var(--crema)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* escena */
+
+.hist{height:700svh;position:relative}
+.esc{--f1:#c65a5a;--f2:#b54b4e;--tx:#fff8ee;--bt:#fff8ee;--bx:#8d2e36;position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;color:var(--tx);background:var(--f2);touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:color .5s,background .5s}
+.esc .fon{position:absolute;inset:0;width:100%;height:100%}.fon .r1{fill:var(--f1);transition:fill .55s}.fon .r2{fill:var(--f2);transition:fill .55s}
+.logo{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 2.6svh);height:8.6svh;transform:translateX(-50%)}.logo svg{height:100%;width:auto;display:block}.logo path{fill:var(--tx);transition:fill .5s}
+.ti{position:absolute;left:0;right:0;top:12.4svh;height:12.6svh;display:grid;place-items:center;text-align:center;padding-inline:18px;will-change:transform,opacity;font-size:min(12vw,5.9svh,76px);line-height:.98}
+.fr{--fw:min(100vw,50svh);position:absolute;left:47%;top:calc(83.8svh - var(--fw)*1.187);width:var(--fw);aspect-ratio:1449/1720;margin-left:calc(var(--fw)/-2);transform-origin:47% 36%;will-change:transform}
+.fr img{position:absolute;display:block;height:auto;max-width:none;-webkit-user-drag:none;pointer-events:none}
+.fr .g{position:absolute;inset:0;transform-origin:50% 96%;will-change:transform}
+.som{position:absolute;left:10%;width:80%;top:90%;height:13%;border-radius:50%;background:radial-gradient(closest-side,#3a0f10a0,#3a0f1048 55%,#3a0f1000)}
+.fr .cz{visibility:hidden;will-change:transform,opacity}.ti{transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1),visibility .3s;opacity:0;visibility:hidden;transform:translateY(22px)}.ti.on{opacity:1;visibility:visible;transform:none}.fr{opacity:0;transition:opacity .25s}.fr.ok{opacity:1}
+.ch{position:absolute;left:0;top:0;will-change:transform;pointer-events:none;filter:drop-shadow(0 8px 8px #3a0f1040)}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pie{position:absolute;left:0;right:0;bottom:calc(100lvh - 100svh + max(2.4svh,env(safe-area-inset-bottom)));padding-inline:20px;display:grid;justify-items:center;gap:1.5svh}
+.pie .b{background:var(--bt);color:var(--bx);min-height:56px;padding:0 34px;box-shadow:0 8px 22px #3a0f102e;transition:background .5s,color .5s,transform .16s}
+.deg{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#fffdfb00,#fffdfbcc 45%,#fffdfb 82%);opacity:0;pointer-events:none}
+.pts{position:absolute;z-index:2;right:max(8px,env(safe-area-inset-right));top:28svh;display:grid;gap:8px}.pts button{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#fffdfbd9;box-shadow:0 4px 12px #3a0f1026;opacity:.72;transition:transform .3s,opacity .3s,box-shadow .3s}.pts img{width:40px;height:40px;object-fit:contain}.pts [aria-pressed=true]{opacity:1;transform:scale(1.12);box-shadow:0 0 0 3px var(--bt),0 6px 16px #3a0f1033}
+@media(min-width:900px){.fr{--fw:min(50vw,62svh);left:68%;top:calc(93svh - var(--fw)*1.187)}.ti{left:max(22px,calc(50vw - 540px));right:auto;width:44vw;top:28svh;height:auto;text-align:left;place-items:start;padding:0;font-size:min(6.8vw,104px)}.logo{left:max(22px,calc(50vw - 540px));transform:none;height:92px}.pts{display:none}.pie{left:max(22px,calc(50vw - 540px));right:auto;padding:0;bottom:14svh;justify-items:start}}
+/* chorreado y de cerca */
+.cer{background:var(--crema);padding:70px 0 20px;position:relative;z-index:2}.cer h2{font-size:clamp(44px,12.4vw,82px);color:var(--r2)}@media(max-width:899px){.cer{display:none}}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:24px max(22px,calc(50vw - 518px)) 14px}.car::-webkit-scrollbar{display:none}
+.car button{flex:1 0 270px;aspect-ratio:4/5;border-radius:30px;scroll-snap-align:center;position:relative;overflow:hidden;text-align:left;color:var(--x);background:repeating-linear-gradient(90deg,var(--a) 0 34px,var(--b) 34px 68px)}.car{cursor:grab;user-select:none}.car.ar{cursor:grabbing;scroll-snap-type:none}
+.car img{position:absolute;left:11%;top:7%;width:78%;height:54%;object-fit:contain;filter:drop-shadow(0 14px 14px #3a0f1040);transition:transform .6s cubic-bezier(.2,.8,.2,1);-webkit-user-drag:none}.car button:hover img{transform:translateY(-8px) rotate(-3deg)}
+.car span{position:absolute;inset:auto 0 0;padding:0 22px 22px;font:italic 400 30px/1.04 Bod}.car small{display:block;font:600 15px/1.3 Mon;margin-top:9px}
+.car [aria-pressed=true]{box-shadow:0 0 0 4px var(--crema),0 0 0 8px var(--r1)}
+/* azulejo y tablero */
+.az{height:92px;display:block;width:100%;position:relative;z-index:2}
+.tab{margin-top:-1px;position:relative;z-index:2;background:var(--crema);padding:58px 0 70px}
+.tab h2,.lo h2,.his h2{font-size:clamp(44px,12.4vw,82px);color:var(--r2)}.tab .su{margin:12px 0 30px;max-width:27em}
+.tam{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:30px}.tam button{border-radius:18px;background:#f9e9e6;min-height:78px;display:grid;place-content:center;gap:1px;text-align:center;transition:background .2s,color .2s}.tam b{font:italic 400 29px/1 Bod}.tam span{font-size:13px;font-weight:600}.tam [aria-pressed=true]{background:var(--r2);color:var(--crema)}
+.cat{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:0 -22px;padding:0 22px}.cat::-webkit-scrollbar{display:none}.cat button{flex:none;white-space:nowrap;min-height:48px;font-weight:600;color:#43191cb0;border-bottom:3px solid #0000}.cat [aria-pressed=true]{color:var(--r2);border-color:var(--r2)}
+.pan{margin-top:20px}.pan ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 8px}@media(min-width:760px){.pan ul{grid-template-columns:repeat(6,1fr);gap:26px 12px}}
+.pan button{width:100%;display:grid;justify-items:center;gap:9px;font-weight:600;font-size:14px;line-height:1.22;color:var(--tinta);text-align:center;align-content:start}
+.pan i{width:min(24vw,108px);aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 20%,#fffaf2);transition:transform .25s}.pan i img{width:88%;height:88%;object-fit:contain;display:block;filter:drop-shadow(0 5px 5px #3a0f1030)}
+/* vasito que se arma */
+.vz{aspect-ratio:1449/1640;position:relative}.vz .in{position:absolute;left:0;top:0;width:100%;aspect-ratio:1449/1720;transform-origin:50% 95%;transition:transform .4s cubic-bezier(.3,1.5,.5,1)}.vz .in>*,.vz .lu img{position:absolute;display:block;max-width:none;height:auto}.vz .lu{inset:0;transform-origin:47% 44%;transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.arm{display:grid;justify-items:center;margin:6px 0 4px}.arm .vz{width:min(74vw,300px);filter:drop-shadow(0 16px 16px #6f212926)}
+@media(min-width:760px){.res{grid-template-columns:320px 1fr;column-gap:50px;align-items:center}.res .arm{grid-row:1/5}}
+.pan button:active i{transform:scale(.94)}.pan [aria-pressed=true]{color:var(--r2)}.pan [aria-pressed=true] i{transform:scale(.95);outline:3px solid var(--r2);outline-offset:4px}.pan [aria-pressed=true] i::after{content:"";position:absolute;right:-3px;bottom:-3px;width:28px;height:28px;border-radius:50%;background:var(--r2) center/15px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.500 5 9.500 10.500 3' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E")}
+.pan small{display:block;font-weight:500;font-size:12.5px;color:#7c6258}
+.seg{display:inline-flex;background:#f9e9e6;border-radius:24px;padding:4px}.seg button{min-height:44px;padding:0 20px;border-radius:21px;font-weight:600;font-size:15px}.res{margin-top:54px;scroll-margin-top:34px;display:grid;gap:18px}.res .it{scroll-margin-top:90px;font-size:27px;line-height:1.16;min-height:2.3em}.res .et{font-weight:700;margin-bottom:8px}.res .seg{background:#f9e9e6}.res .seg [aria-pressed=true]{background:var(--r2);color:var(--crema)}.res .b{width:100%}
+.pron{display:flex;align-items:center;gap:14px;margin:10px 0 24px;padding:10px 18px 10px 12px;border:2px dashed #b5393c66;border-radius:22px;font-weight:600;font-size:15px}.pron img{width:44px;height:52px;object-fit:contain}.pron b{margin-left:auto;color:var(--r2);font-weight:700}
+.avi{color:var(--r2);font-weight:600;min-height:1.5em;font-size:15px;margin-top:12px}
+@media(min-width:760px){.res .b{width:auto;justify-self:start}}
+.bar{position:fixed;left:14px;right:14px;max-width:520px;margin:auto;bottom:calc(14px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;background:var(--vino);color:var(--crema);border-radius:32px;padding:6px 6px 6px 116px;box-shadow:0 10px 26px #43191c4d;transition:opacity .25s,transform .25s;z-index:9}.bar .vz{position:absolute;left:4px;bottom:3px;width:118px;filter:drop-shadow(0 6px 9px #43191c59)}.bar.n{opacity:0;transform:translateY(20px);pointer-events:none}.bar span{flex:1;white-space:pre-line;font-weight:600;font-size:14.5px;line-height:1.2}.bar a{flex:none;min-height:46px;padding:0 17px}
+/* promo, historia, locales */
+.pro{position:relative;overflow:hidden;color:var(--crema);text-align:center;padding:74px 0 80px;background:repeating-linear-gradient(90deg,var(--r1) 0 38px,var(--r2) 38px 76px)}
+.pro .d{display:inline-block;border:2px dotted #fbf5ecb0;border-radius:24px;padding:9px 20px;font-weight:600;background:var(--r2)}
+.pro .k{display:grid;grid-template-columns:1fr 1fr;max-width:520px;margin:28px auto 0;background:var(--crema);color:var(--r2);font-weight:600;border-radius:26px;padding:26px 0}.pro .k>div+div{border-left:2px dotted #8d2e3680}.pro .k .it{font-size:clamp(48px,14vw,80px);line-height:1.25;display:block}.pro .k span+span{font-size:18px}
+.pro .w{position:relative}.pro .fo{display:block;position:relative;width:min(66vw,300px);margin:34px auto -80px}.pro .fo img{width:100%;display:block}
+.his{padding:84px 0;background:var(--crema)}.his p{font-size:18px;max-width:31em;margin-top:20px}
+.lo{background:var(--salvia);padding:80px 0 0}.lo .g2{display:grid;gap:38px;margin-top:36px}@media(min-width:760px){.lo .g2{grid-template-columns:1fr 1fr}}
+.lo h3{font-size:33px;color:var(--r2);margin-bottom:8px}.lo .h{margin:10px 0 18px;display:grid;grid-template-columns:auto 1fr;gap:2px 18px;font-size:16px}.lo .h dd{margin:0}
+.fin{background:var(--r2);color:var(--crema);margin-top:76px;padding:56px 22px 110px;text-align:center}.fin svg{width:min(72vw,360px);height:auto;display:block;margin:0 auto 30px}.fin path{fill:var(--crema)}.fin small{display:block;font-size:14px;margin-top:22px;opacity:.85;text-wrap:balance}
+</style></head><body>
+<section class="hist" id="hist" aria-label="Los helados de Artesian"><div class="esc" id="esc">
+<svg class="fon" id="fon" preserveAspectRatio="none" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+<div class="logo" role="img" aria-label="Artesian, hacemos helado artesanal">@@LOGO@@</div>
+<div id="tis"></div>
+<div class="deg" id="deg"></div><div class="fr" id="fr"><div class="som" id="som"></div><div class="g" id="g"></div></div>
+<div id="chs" aria-hidden="true"></div><canvas id="fx"></canvas><div class="pts" id="pts"></div>
+<div class="pie"><a class="b" id="qui" href="#tablero">Quiero este</a></div>
+</div></section>
+<section class="cer"><div class="w"><h2>Sabores para empezar</h2></div><div class="car" id="car"></div></section>
+<section class="tab" id="tablero"><div class="w"><h2>Armá tu pedido</h2><p class="su">Tocá los sabores y mirá cómo se arma tu vasito.</p>
+<div class="tam" id="tam"></div><div class="pron"><img id="cuc" alt="">Cucurucho<b>Próximamente</b></div><div class="cat" id="cat"></div><div class="pan"><ul id="lis"></ul></div><p class="avi" id="avi" role="status"></p>
+<div class="res" id="fin"><div class="arm"><div class="vz" id="vg"></div></div><div><div class="et">Tu pedido</div><div class="it" id="res"></div></div><div><div class="et">Lo retirás en</div><div class="seg" id="loc"><button data-v="51 y 16">51 y 16</button><button data-v="City Bell">City Bell</button></div></div><a class="b v" id="ped">Pedir por WhatsApp</a></div></div></section>
+<section class="pro"><div class="w"><span class="d">Lunes, martes y jueves</span><div class="k"><div><span class="it">1 kg</span><span>+ ¼ de regalo</span></div><div><span class="it">2 kg</span><span>+ ½ de regalo</span></div></div><div class="fo"><img id="fop" alt="Helado de Artesian"></div></div></section>
+<section class="his"><div class="w"><h2>De familia heladera</h2><p>La familia de Diego Rossi fundó Pérsico, la heladería de diagonal 80. En 2021 él volvió a hacer helado en su casa, y dos años después abrió la esquina de 51 y 16.</p><p>También hay café y pastelería para quedarse un rato.</p></div></section>
+<section class="lo" id="locales"><div class="w"><h2>Dónde estamos</h2><div class="g2">
+<div><h3>La Plata</h3><p>Avenida 51 Nº 1052, esquina 16</p><dl class="h"><dt>Lun a jue</dt><dd>10 a 24</dd><dt>Viernes</dt><dd>10 a 1</dd><dt>Sábado</dt><dd>11 a 1</dd><dt>Domingo</dt><dd>11 a 24</dd></dl><a class="b v" href="https://www.google.com/maps/search/?api=1&query=Artesian+Helados&query_place_id=ChIJ2UshUWnnopUReI1I5bTxOUU">Cómo llegar</a></div>
+<div><h3>City Bell</h3><p>473 bis Nº 396</p><dl class="h"><dt>Dom a jue</dt><dd>12 a 23:30</dd><dt>Vie y sáb</dt><dd>12 a 1</dd></dl><a class="b v" href="https://www.google.com/maps/search/?api=1&query=Artesian+Helados+City+Bell&query_place_id=ChIJ5cymAPvfopUREvAK1Hoe_kw">Cómo llegar</a></div></div></div>
+<div class="fin">@@LOGO@@<a href="https://www.instagram.com/artesian.helados">@artesian.helados</a><small>Propuesta de diseño, no es el sitio oficial. Imágenes ilustrativas.</small></div></section>
+<div class="bar n" id="bar"><div class="vz" id="vm" aria-hidden="true"></div><span id="bt" role="status"></span><a class="b" href="#fin">Ver pedido</a></div>
+<script>
+const IMG=@@IMG@@,POS=@@POS@@,$=i=>document.getElementById(i),WA='549XXXXXXXXXX';
+const pon=(e,n)=>{if(e._n==n)return;e._n=n;const p=POS[n];e.src=IMG[n];e.style.cssText=`left:${p[0]}%;top:${p[1]}%;width:${p[2]}%`};
+const {sin,cos,min,max,abs,PI,random,round}=Math,sat=x=>min(1,max(0,x)),seg=(a,b,x)=>sat((x-a)/(b-a)),ss=(a,b,x)=>{x=seg(a,b,x);return x*x*(3-2*x)},L=(a,b,k)=>a+(b-a)*k;
+/* Los helados de la portada: t título, s sabores, f fondo, x texto, b botón, k color de las gotitas */
+const CO=[
+{t:'Dulce de leche granizado',s:['Dulce de leche granizado','Frutilla a la crema'],f:['#b5393c','#9f2c31'],x:'#fffaf5',b:['#fffaf5','#9c2b30'],k:'#c98f52',k2:'#f3bdb8',ch:[0,6,4,1,2,3]},
+{t:'Chocolate, bien chocolate',s:['Chocolate','Chocolate amargo'],f:['#fffdfb','#f5dcd9'],x:'#9c2b30',b:['#9c2b30','#fffaf5'],k:'#6d3f2c',k2:'#4a2a20',ch:[0,1,2,11,1,0]},
+{t:'Crema Artesian y chocolate',s:['Crema Artesian','Chocolate'],f:['#8a232a','#741a21'],x:'#fffaf5',b:['#fffaf5','#7a1d24'],k:'#f3e6c6',k2:'#8a5a45',ch:[10,1,6,2,10,0]},
+{t:'Frutilla granizada',s:['Frutilla granizada','Americana'],f:['#fffdfb','#f3cfcc'],x:'#9c2b30',b:['#9c2b30','#fffaf5'],k:'#e6a09d',k2:'#f6ecd6',ch:[3,4,0,5,1,4]}];
+const TON={'Americana':'#fbf2dc','Tramontana':'#f3dfba','Granizado':'#f1e8da','Menta granizada':'#cfe8da','Crema Artesian':'#f8ecc9','Vainilla tradicional':'#f7e6ae','Cookies & Cream':'#d9d0c8','Sambayón':'#f2d487','Sambayón granizado':'#e8ca82','Banana split':'#f4dc9a','Frutilla a la crema':'#f5c0ba','Mousse de limón':'#f6efb0','Mascarpone con frutos rojos':'#e9bcc8','Crema de nuez':'#dcbf98','Pistacchio':'#bfc486','Capuccino del Corso':'#bd9068','Coco loco':'#fbf7ee','Dulce de leche':'#d39a5a','Dulce de leche doble':'#bd7f40','Dulce de leche granizado':'#c98f52','Dulce de leche doble con brownie':'#a86c38','Chocotorta':'#a27a58','Chocolate blanco':'#faefd2','Chocolate':'#85543c','Nocciolate':'#a3734f','Chocolate amargo':'#5e3527','Chocolate con almendras':'#7c4c35','Chocolate goloso':'#734230','Chocolate tano':'#6a3d2c','Marquise':'#543024','Limón':'#f8f4c4','Frutilla':'#e87f7c','Frutilla granizada':'#e59a97','Maracuyá':'#f3bb49','Frambuesa':'#cf4d62','Durazno y naranja':'#f5ae66','Blend frutal':'#ec8f79','Melón':'#f6c189','Sandía':'#ee7c78','Mandarina':'#f59f4c'};
+{const B=()=>{const n=innerWidth<900?9:19,s=1000/n,ln=k=>{const d=k*s;return[500+d,500+d*.99,500+d*1.1,500+d*2]};let q='<defs><linearGradient id="lz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1a12" stop-opacity=".14"/><stop offset=".3" stop-color="#fff" stop-opacity=".07"/><stop offset=".62" stop-color="#5a1a12" stop-opacity=".12"/><stop offset=".76" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#5a1a12" stop-opacity=".1"/></linearGradient></defs><rect class="r2" width="1000" height="1000"/>';for(let i=-n-1;i<n+1;i+=2){const a=ln(i-.5),b=ln(i+.5);q+=`<path class="r1" d="M${a[0]} 0L${a[1]} 560C${a[1]} 680 ${a[2]} 730 ${a[3]} 1000L${b[3]} 1000C${b[2]} 730 ${b[1]} 680 ${b[1]} 560L${b[0]} 0Z"/>`}$('fon').innerHTML=q+'<rect width="1000" height="1000" fill="url(#lz)"/>'};B();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!=w){w=innerWidth;B()}})}
+/* cada sabor se pinta sobre la misma foto: luz en un canal, pedacitos en otro */
+const CC=/graniz|cookies|tramontana|brownie|chocotorta|almendras|nocciolate/i,GR={},TI_={},hex=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));
+const listo=Promise.all(['gt','gm','gb'].map(async n=>{const i=new Image();i.src=IMG[n];await i.decode();const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(i,0,0);GR[n]=x.getImageData(0,0,c.width,c.height)}));
+function tinte(n,sab){const k=n+sab;if(TI_[k])return TI_[k];const g=GR[n],t=hex(TON[sab]||'#f3e8d2'),o=new ImageData(new Uint8ClampedArray(g.data),g.width,g.height),d=o.data,w=[255,253,248],os=(t[0]+t[1]+t[2])/3<130,ST=[[0,t.map((v,i)=>v*[.34,.24,.2][i])],[85,t.map((v,i)=>v*[.74,.62,.56][i])],[165,t],[215,t.map((v,i)=>v+(w[i]-v)*(os?.22:.42))],[256,t.map((v,i)=>v+(w[i]-v)*(os?.6:.9))]],U=[0,1,2].map(c=>Uint8ClampedArray.from({length:256},(_,l)=>{let i=0;while(l>=ST[i+1][0])i++;const f=(l-ST[i][0])/(ST[i+1][0]-ST[i][0]);return ST[i][1][c]+(ST[i+1][1][c]-ST[i][1][c])*f})),ch=n=='gt'&&CC.test(sab);
+ for(let i=0;i<d.length;i+=4){const l=d[i],q=ch?d[i+1]/255:0;d[i]=U[0][l]*(1-q)+(52+l*.2)*q;d[i+1]=U[1][l]*(1-q)+(28+l*.18)*q;d[i+2]=U[2][l]*(1-q)+(20+l*.16)*q}
+ const c=document.createElement('canvas');c.width=g.width;c.height=g.height;c.getContext('2d').putImageData(o,0,0);return TI_[k]=c.toDataURL('image/webp',.85)}
+const forma=s=>CC.test(s)?'gt':'gm';
+/* vasito que se va armando: abajo el primer sabor, arriba los demás */
+const LU=[[],[[0,0,1]],[[0,0,1]],[[1,-13,.66],[-11,1,.64],[14,3,.62]],[[1,-22,.60],[-11,-7,.60],[14,-6,.59],[2,5,.56]]];
+function vasito(el){const im=(n,src)=>{const e=new Image(),p=POS[n];e.alt='';e.src=src||IMG[n];e.style.cssText=`left:${p[0]}%;top:${p[1]}%;width:${p[2]}%`;return e};el.innerHTML='<div class="in"></div>';const q=el.firstChild,v=im('vaso'),fr=im('frente');fr.style.zIndex=9;q.append(v,fr);let base,bs,m=new Map();
+ return()=>{const s=E.sab,arr=s.length==2?s.slice(1):s,qt=matchMedia('(prefers-reduced-motion:reduce)').matches;q.style.transform=`scale(${[.88,.93,.97,1][E.tam]})`;
+ if(bs!=s[0]){bs=s[0];const a=base;if(bs){base=im('gb',tinte('gb',bs));base.style.zIndex=1;q.append(base);qt||base.animate([{opacity:0,transform:'translateY(9%)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'})}else base=0;a&&setTimeout(()=>a.remove(),bs?260:0)}
+ for(const[k,e]of m)if(!arr.includes(k)){m.delete(k);qt?e.remove():e.animate([{opacity:1},{opacity:0,translate:'0 -34%'}],{duration:220,easing:'ease-in'}).onfinish=()=>e.remove()}
+ arr.forEach((k,i)=>{const[x,y,z]=LU[s.length][i];let e=m.get(k),nu=!e;if(nu){e=document.createElement('div');e.className='lu';const f=forma(k);e.append(im(f,tinte(f,k)));m.set(k,e);q.append(e)}e.style.zIndex=2+i;e.style.transform=`translate(${x}%,${y}%) scale(${z})`;
+ if(nu&&!qt&&!(k==s[0]&&s.length>2)){e.animate([{translate:'0 -120%',scale:'.92 1.12',easing:'cubic-bezier(.5,0,.9,.6)'},{translate:'0 0',scale:'1.1 .84',offset:.55,easing:'ease-out'},{scale:'.96 1.06',offset:.76},{translate:'0 0',scale:'1 1'}],{duration:620});q.animate([{rotate:'0deg'},{rotate:'0deg',offset:.52},{rotate:i%2?'-3deg':'3deg',offset:.68},{rotate:'0deg'}],{duration:760})}})}}
+let V=[];
+const E={tam:1,loc:'51 y 16',sab:[]};
+const TAM=[['Vaso','chico',3],['¼','kilo',3],['½','kilo',3],['1','kilo',3]],TXT=['un vasito','1/4 kg','1/2 kg','1 kg'];
+const CAR={'Cremas':['Americana','Tramontana','Granizado','Menta granizada','Crema Artesian','Vainilla tradicional','Cookies & Cream','Sambayón','Sambayón granizado','Banana split','Frutilla a la crema','Mousse de limón','Mascarpone con frutos rojos','Crema de nuez','Pistacchio','Capuccino del Corso','Coco loco'],'Dulces de leche':['Dulce de leche','Dulce de leche doble','Dulce de leche granizado','Dulce de leche doble con brownie','Chocotorta'],'Chocolates':['Chocolate blanco','Chocolate','Nocciolate','Chocolate amargo','Chocolate con almendras','Chocolate goloso','Chocolate tano','Marquise'],'Frutas':['Limón','Frutilla','Frutilla granizada','Maracuyá','Frambuesa','Durazno y naranja','Blend frutal','Melón|estacional','Sandía|estacional','Mandarina|estacional']};
+let cat='Cremas';const btn=(l,f,on)=>l.map((x,i)=>`<button type="button" data-v="${f(x,i)[0]}" aria-pressed="${on(x,i)}">${f(x,i)[1]}</button>`).join('');
+const junta=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+(/^h?i/i.test(l.at(-1))?' e ':' y ')+l.at(-1);
+function pinta(){
+ $('tam').innerHTML=btn(TAM,(x,i)=>[i,`<b>${x[0]}</b><span>${x[1]}</span>`],(x,i)=>i==E.tam);$('cat').innerHTML=btn(Object.keys(CAR),x=>[x,x],x=>x==cat);
+ $('lis').innerHTML=CAR[cat].map(s=>{const[n,e]=s.split('|');return`<li><button type="button" data-v="${n}" aria-pressed="${E.sab.includes(n)}"><i style="--c:${TON[n]||'#f3e8d2'}">${GR.gt?`<img alt="" src="${tinte(forma(n),n)}">`:''}</i><span>${n}${e?`<small>${e}</small>`:''}</span></button></li>`}).join('');
+ const j=junta(E.sab);$('res').textContent=E.sab.length?`${TXT[E.tam][0].toUpperCase()+TXT[E.tam].slice(1)} de ${j}`:'Todavía no elegiste sabores';
+ $('bt').textContent=E.sab.length?E.sab.length+'\u00a0'+(E.sab.length>1?'sabores\n':'sabor\n')+TXT[E.tam].replace('un ',''):'Elegí tus sabores';
+ if(GR.gt)V.forEach(f=>f());marca();
+ document.querySelectorAll('#loc button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==E.loc));
+ $('ped').href='https://wa.me/'+WA+'?text='+encodeURIComponent(E.sab.length?`Hola, quiero pedir ${TXT[E.tam]} de ${j}. Lo retiro en ${E.loc}.`:'Hola, quiero hacer un pedido.')}
+$('tam').onclick=e=>{const b=e.target.closest('button');if(!b)return;E.tam=+b.dataset.v;E.sab=E.sab.slice(0,TAM[E.tam][2]);$('avi').textContent='';pinta()};
+$('cat').onclick=e=>{const b=e.target.closest('button');if(b){const x=$('cat').scrollLeft;cat=b.dataset.v;pinta();$('cat').scrollLeft=x}};
+$('lis').onclick=e=>{const b=e.target.closest('button');b&&toca(b.dataset.v)};
+$('loc').onclick=e=>{const b=e.target.closest('button');if(b){E.loc=b.dataset.v;pinta()}};
+const carga=i=>{E.sab=[...CO[i].s].reverse();$('avi').textContent='';pinta()};const marca=()=>[...$('car').children].forEach((x,i)=>{const s=E.sab.includes(CO[i].s[0]);x.setAttribute('aria-pressed',s);x.querySelector('small').textContent=s?'Ya está en tu pedido':'Agregar al pedido'});
+function toca(n){const i=E.sab.indexOf(n),x=$('cat').scrollLeft;let av=0;$('avi').textContent='';if(i>=0)E.sab.splice(i,1);else if(E.sab.length>=TAM[E.tam][2])av=1;else E.sab.push(n);pinta();$('cat').scrollLeft=x;if(av)$('bt').textContent=$('avi').textContent=`Máximo ${TAM[E.tam][2]} sabores`}
+
+$('tis').innerHTML=CO.map((o,i)=>`<${i?'div':'h1'} class="ti it">${o.t}</${i?'div':'h1'}>`).join('');$('pts').innerHTML=CO.map((o,i)=>`<button type="button" aria-label="${o.t}"><img src="${IMG['t'+i]}" alt=""></button>`).join('');
+$('car').innerHTML=CO.map((o,i)=>`<button type="button" data-v="${i}" style="--a:${o.f[0]};--b:${o.f[1]};--x:${o.x}"><img src="${IMG['t'+i]}" alt="" draggable="false"><span>${o.s[0]}<small>Agregar al pedido</small></span></button>`).join('');
+let movi=0;$('car').onclick=e=>{if(movi)return;const b=e.target.closest('button');b&&toca(CO[b.dataset.v].s[0])};
+$('fop').src=IMG.p0;
+$('cuc').src=IMG.i9;
+{const k=$('car');let x,s,d=0;k.addEventListener('pointerdown',e=>{if(e.pointerType!='mouse')return;d=1;movi=0;x=e.clientX;s=k.scrollLeft});addEventListener('pointermove',e=>{if(!d)return;const m=e.clientX-x;if(abs(m)>5){movi=1;k.classList.add('ar')}k.scrollLeft=s-m});addEventListener('pointerup',()=>{d=0;k.classList.remove('ar');setTimeout(()=>movi=0)})}
+/* escena: cada parada de la página es un helado */
+const H=$('hist'),es=$('esc'),cv=$('fx'),c=cv.getContext('2d'),fr=$('fr'),N=CO.length,TI=[...document.querySelectorAll('.ti')],PT=[...$('pts').children],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* paradas: 0 primer plano, 1..4 un helado cada una */
+let W,HH,fw,dpr,p=0,t=0,last=0,id=0,vis=true,P=[],res={y:0,v:0},act=-1,arr=0,cam=0,emp=0;
+const CZ=CO.map(()=>({})),GG=$('g');{const n=(k,x)=>{const e=new Image();e.alt='';pon(e,k);if(x)e.className='cz';GG.append(e);return e};n('vaso');for(const l of'bltf')CO.forEach((o,i)=>CZ[i][l]=n(l+i,1));n('frente');Promise.all([...GG.children].map(e=>e.decode().catch(()=>{}))).then(()=>$('fr').classList.add('ok'))}
+const LG=[[.10,.33,1,-20],[.76,.305,.6,30],[.03,.50,.72,60],[.955,.66,.72,-40],[.06,.745,.8,10],[.93,.80,.85,100]],CH=CO.flatMap((o,q)=>LG.map((a,j)=>{const e=new Image();e.src=IMG['i'+o.ch[j]];e.className='ch';e.alt='';$('chs').append(e);return{e,q,j,x:a[0],y:a[1],s:a[2],g:a[3],f:random()*6}}));
+const size=()=>{W=es.clientWidth;HH=es.clientHeight;fw=fr.offsetWidth;dpr=min(devicePixelRatio||1,1.5);cv.width=W*dpr;cv.height=HH*dpr;CH.forEach(o=>o.e.style.width=fw*.205*o.s+'px');go()};
+const U0=.12,U=N-1+U0+.45,lar=()=>H.offsetHeight-es.offsetHeight,meta=()=>sat(-H.getBoundingClientRect().top/lar())*U,ir=i=>scrollTo({top:H.offsetTop+(i?lar()*(i+U0)/U:0),behavior:quieto?'auto':'smooth'});
+PT.forEach((b,i)=>b.onclick=()=>ir(i));$('qui').onclick=()=>carga(max(0,act));
+function golpe(f,col,n){res.v+=f;cam=f*.6;emp=1;if(quieto)return;const R=fr.getBoundingClientRect(),q=es.getBoundingClientRect(),x=R.left-q.left+R.width/2,y=R.top-q.top+R.height*.43;for(let i=0;i<n;i++){const a=-PI/2+(random()-.5)*2.5,v=R.width*(.5+random()*1.15);P.push({x:x+(random()-.5)*R.width*.6,y,vx:cos(a)*v,vy:sin(a)*v,l:0,m:.8+random()*.5,z:R.width*(.005+random()*random()*.022),c:col,g:random()*6})}}
+function tema(i){if(i==act)return;act=i;const o=CO[i],s=es.style;s.setProperty('--f1',o.f[0]);s.setProperty('--f2',o.f[1]);s.setProperty('--tx',o.x);s.setProperty('--bt',o.b[0]);s.setProperty('--bx',o.b[1]);PT.forEach((b,j)=>b.setAttribute('aria-pressed',j==i));TI.forEach((e,j)=>e.classList.toggle('on',j==i))}
+/* cambio de helado: salta el de arriba, sale el de abajo, cae un sabor y después el otro */
+let cur=0;const pone=(e,o,x=0,y=0,r=0,a=1,b=a)=>{e.style.visibility=o>.01?'visible':'hidden';e.style.opacity=o;e.style.transform=`translate(${x*fw/100}px,${y*fw/100}px) rotate(${r}deg) scale(${a},${b})`};
+const quieta=i=>CZ.forEach((z,j)=>{const o=+(j==i);pone(z.b,o);pone(z.t,o);pone(z.f,o);pone(z.l,0)});
+const SAL=.46,C1=.32,F1=.96,C2=1.02,F2=1.70,FIN=1.90;
+function anima(s){const A=CZ[s.a],B=CZ[s.b],d=s.b>s.a?1:-1,T=s.t;
+ let u=seg(0,SAL,T);pone(A.t,1-seg(.8,1,u),-d*u*u*125,-sin(u*PI*.6)*78,-d*38*u,1+u*.35);
+ u=seg(.10,.10+SAL,T);pone(A.b,1-seg(.0,.35,u));pone(A.f,1-seg(.0,.2,u));pone(A.l,seg(.0,.12,u)*(1-seg(.8,1,u)),d*u*u*120,24-24*seg(0,.3,u)-sin(u*PI*.6)*66,d*34*u,1+u*.3);
+ // primer sabor
+ u=seg(C1,F1,T);let a=seg(F1,F1+.15,T),g=Math.pow(u,1.55);if(T>=C1)pone(B.l,1-seg(.55,1,a),d*10*(1-g),-150*(1-g)+13*g+a*5,d*46*(1-g),(1+.75*(1-g))*(1+a*.16),(1+.75*(1-g))*(1-a*.62)*(1+.10*sin(u*PI)));
+ pone(B.b,seg(.25,.8,a));pone(B.f,seg(.86,.97,seg(C2,F2,T)));
+ // segundo sabor
+ u=seg(C2,F2,T);g=Math.pow(u,1.55);if(T>=C2)pone(B.t,1,-d*12*(1-g),-165*(1-g),-d*52*(1-g),1+.95*(1-g),(1+.95*(1-g))*(1+.10*sin(u*PI)));
+ if(s.p<F1&&T>=F1)golpe(.9,CO[s.b].k2,18);if(s.p<F2&&T>=F2)golpe(1.7,CO[s.b].k,34);tema(T>.34?s.b:s.a)}
+let pi=-1,pT=0;
+function dib(dt){
+ const q=min(N-1,max(0,p-U0));let i=min(N-2,Math.floor(q)),k=q-i,T=seg(.10,.90,k)*FIN;const z0=quieto?Math.round(q):T<=0?i:T>=FIN?i+1:-1;
+ if(z0>=0){if(pi==i&&pT<F2&&T>=FIN&&!quieto)golpe(1.7,CO[i+1].k,34);tema(cur=z0);quieta(z0);if(!quieto){const z=CZ[z0],k=res.y*.55;pone(z.t,1,arr/fw*22,-k*12,arr/fw*9,1+k*.5,1-k*.9)}}
+ else{CZ.forEach((z,j)=>{if(j!=i&&j!=i+1)for(const l of'bltf')z[l].style.visibility='hidden';if(j==i+1)for(const l of'bltf')z[l].style.visibility='hidden'});anima({a:i,b:i+1,t:T,p:pi==i?pT:T})}pi=i;pT=T;$('deg').style.opacity=ss(N-1+U0+.12,U-.04,meta());
+ cam*=Math.pow(.004,dt);emp*=Math.pow(.02,dt);
+ GG.style.transform=`translateY(${res.y*1.8}%) scale(${1+res.y*.45},${1-res.y*.6})`;
+ fr.style.transform=`scale(${1+cam*.05})`;
+ CH.forEach(o=>{const e=o.e,d=q-o.q,v=1-ss(.16,.52,abs(d));if(v<.01){e.style.visibility='hidden';return}const vv=.6+(o.j%3)*.3,sg=o.x<.5?-1:1,en=1-v;e.style.visibility='visible';e.style.opacity=v;e.style.transform=`translate(-50%,-50%) translate(${(W>=900?.505+o.x*.48:o.x)*W+arr*.18*vv+en*sg*70+emp*sg*16*vv}px,${o.y*HH+(d<0?-en*HH*.35:en*HH*.22)*vv+9*sin(t*.9+o.f)-emp*24*vv}px) rotate(${o.g+d*70*vv*sg+7*sin(t*.6+o.f)+emp*sg*16}deg)`})}
+function part(dt){c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,HH);P=P.filter(o=>(o.l+=dt/o.m)<1);for(const o of P){o.vy+=fw*3.2*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.g+=dt*7;c.save();c.translate(o.x,o.y);c.rotate(o.g);c.globalAlpha=1-o.l*o.l;c.fillStyle=o.c;c.beginPath();c.ellipse(0,0,o.z*1.3,o.z,0,0,7);c.fill();c.restore()}}
+function loop(ms){id=0;if(!vis||document.hidden)return;const dt=min(.04,(ms-last)/1000||0);last=ms;t+=dt;const m=meta();{const e=m-p,v=max(.85,abs(e)*1.5)*dt*(m>U-.2?1.8:1);p=quieto?m:p+max(-v,min(v,e*(1-Math.pow(.004,dt))))};if(abs(m-p)<.0005)p=m;if(!on)arr*=Math.pow(.0005,dt);
+ res.v+=(-190*res.y-13*res.v)*dt;res.y+=res.v*dt;if(quieto)res.y=0;dib(dt);part(dt);id=requestAnimationFrame(loop)}
+let on=0;const go=()=>{if(!id)id=requestAnimationFrame(loop)};self.__salta=()=>{p=meta();res={y:0,v:0};P=[];pi=-1};
+{let x0=0,y0=0;es.addEventListener('pointerdown',e=>{if(e.target.closest('button,a'))return;x0=e.clientX;y0=e.clientY;on=1});addEventListener('pointermove',e=>{if(!on)return;const d=e.clientX-x0;if(on==1&&abs(d)>8&&abs(d)>abs(e.clientY-y0))on=2;if(on==2)arr=d});
+const up=e=>{if(on==2&&e.type=='pointerup'){const d=e.clientX-x0;if(abs(d)>min(60,W*.14))ir(max(0,min(N-1,act+(d<0?1:-1))))}on=0};addEventListener('pointerup',up);addEventListener('pointercancel',up)}
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis&&go()}).observe(es);document.addEventListener('visibilitychange',go);addEventListener('resize',size);
+{const S=new Set(),b=$('bar'),o=new IntersectionObserver(e=>{e.forEach(x=>S[x.isIntersecting?'add':'delete'](x.target.id));b.classList.toggle('n',!(S.has('lis')||S.has('tam'))||S.has('fin'))},{rootMargin:'0px 0px -22% 0px'});['lis','tam','fin'].forEach(i=>o.observe($(i)))}
+pinta();size();listo.then(()=>{V=[vasito($('vm')),vasito($('vg'))];pinta()});
+</script></body></html>

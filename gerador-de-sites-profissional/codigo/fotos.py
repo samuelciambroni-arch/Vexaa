@@ -8,7 +8,7 @@ with PW() as p:
     g.goto('file:///CAMINHO/previa.html');g.wait_for_timeout(500);I=[]
     for a in sys.argv[2:]:
         if a[0]=='!': g.evaluate(a[1:]);g.wait_for_timeout(1500)
-        elif a[0] in '#.':
+        elif a[0]=='#' or (a[0]=='.' and not a[1].isdigit()):
             i,_,o=a.partition('+');g.evaluate(f"document.documentElement.style.scrollBehavior='auto';scrollTo(0,document.querySelector('{i}').getBoundingClientRect().top+scrollY+{o or 0})")
         else: g.evaluate(f"document.documentElement.style.scrollBehavior='auto';scrollTo(0,{a}/4*(hist.offsetHeight-esc.offsetHeight))");g.wait_for_timeout(60);g.evaluate('__salta()')
         g.wait_for_timeout(160);I.append(cv2.imdecode(np.frombuffer(g.screenshot(type='jpeg',quality=88),np.uint8),1))

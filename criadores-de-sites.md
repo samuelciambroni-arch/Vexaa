@@ -1,5 +1,7 @@
 # Criadores de sites
 
+Guia completo: [gerador-de-sites-profissional](gerador-de-sites-profissional/SKILL.md)
+
 Regras para qualquer Claude ou agente antes de procurar um cliente ou fazer um site.
 
 ## Escolher o negócio
